@@ -1,0 +1,15 @@
+NAME = body
+ROOT = iki1uc
+SYSTEM = 6E
+MODUL = body
+DIM = D3
+
+ROLLE = Energie / Bewegung / Ausführung
+FUNKTION = Träger aller dynamischen Prozesse im 6E-Würfel
+
+POSITION = D3
+PARITY = D4 ↔ D5
+TMP-LAEUFER = SYQ
+
+STATUS = STABIL
+READY = 100%
